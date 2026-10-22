@@ -12,14 +12,4 @@ public class SceneLoader : MonoBehaviour
     {
         Application.Quit();
     }
-
-    public void Choice(string sceneName)
-    {
-        SceneManager.LoadScene(sceneName);
-    }
-
-    public void Lounge(string sceneName)
-    {
-        SceneManager.LoadScene(sceneName);
-    }
 }
