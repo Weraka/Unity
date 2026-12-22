@@ -107,3 +107,7 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Muzyka z Unity Asset Store (licencja nie pozwala udostępniać plików)
+/Assets/Audio/
+/Assets/Audio.meta
