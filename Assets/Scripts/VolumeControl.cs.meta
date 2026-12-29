@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 56f540079460dd4409d31eecaf815ee9
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - soundOn: {fileID: 21300000, guid: ea8a33ee19a74d34e841695d3e6282a1, type: 3}
+  - soundOff: {fileID: 21300000, guid: fa70cec1268f44e4f8a718520cfb3021, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
